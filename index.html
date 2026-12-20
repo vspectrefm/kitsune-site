@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I Accidentally Married a Kitsune · Companion</title>
+  <meta name="description" content="Companion site for I Accidentally Married a Kitsune, a playable supernatural romcom on OoC by Spectre FM. Three years of matchmaking. One disastrous reassignment.">
+  <meta name="theme-color" content="#1e2445">
+  <meta property="og:title" content="I Accidentally Married a Kitsune">
+  <meta property="og:description" content="Three years of matchmaking. One disastrous reassignment.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='%23c9441f'/%3E%3Cpath d='M18 46 L22 18 L32 30 L42 18 L46 46 Z' fill='none' stroke='%23fbf5e9' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/shippori-mincho-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/zen-kaku-gothic-new-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Decorative red thread that draws as you scroll -->
+  <svg class="thread" aria-hidden="true" focusable="false" preserveAspectRatio="none" viewBox="0 0 40 1000">
+    <path class="thread__path" d="M20 0 C 34 60, 6 120, 20 180 S 34 300, 20 360 S 6 480, 20 540 S 34 660, 20 720 S 6 840, 20 900 S 30 970, 20 1000"/>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Site">
+      <a class="nav__brand" href="#top">
+        <span class="seal seal--tiny" aria-hidden="true">縁</span>
+        <span class="nav__brand-text">Married a Kitsune</span>
+      </a>
+      <ul class="nav__links">
+        <li data-needs="prologue"><a href="#prologue">Prologue</a></li>
+        <li><a href="#neighborhood">Neighborhood</a></li>
+        <li><a href="#playing">After dark</a></li>
+        <li data-needs="covers"><a href="#covers">Covers</a></li>
+      </ul>
+      <a class="btn btn--play btn--small" data-ooc hidden href="#" rel="noopener">Play on OoC</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="title">
+      <canvas class="hero__leaves" aria-hidden="true"></canvas>
+
+      <div class="hero__inner">
+        <figure class="hero__art" data-slot="hero" hidden>
+          <span class="corner corner--tl" aria-hidden="true"></span>
+          <span class="corner corner--tr" aria-hidden="true"></span>
+          <span class="corner corner--bl" aria-hidden="true"></span>
+          <span class="corner corner--br" aria-hidden="true"></span>
+        </figure>
+
+        <!-- Shown only when no poster is configured -->
+        <div class="hero__plate">
+          <svg class="hero__fox" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+            <circle cx="100" cy="100" r="92" class="hero__fox-ring"/>
+            <path d="M52 150 L62 54 L100 96 L138 54 L148 150 Q100 176 52 150 Z" class="hero__fox-face"/>
+            <path d="M78 122 Q86 116 94 122 M106 122 Q114 116 122 122" class="hero__fox-eyes"/>
+          </svg>
+          <button class="stamp-btn" type="button" aria-label="Stamp the case file"><span class="seal seal--large" aria-hidden="true">縁</span></button>
+        </div>
+
+        <div class="hero__copy">
+          <p class="eyebrow">A playable supernatural romcom on OoC · by Spectre FM</p>
+          <h1 id="title" class="hero__title">
+            <span class="hero__title-small">I Accidentally</span>
+            <span class="hero__title-big">Married a Kitsune</span>
+          </h1>
+          <p class="hero__hook">Three years of matchmaking. <em>One disastrous reassignment.</em></p>
+          <div class="hero__intro">
+            <p>Three years ago, you asked the local shrine not to be alone anymore. Kohaku tried a train delay, a spare ticket, and a conveniently timed umbrella. None of it worked.</p>
+            <p>Now she’s at your apartment with dinner for two and a stamped document with her own name on it. She calls it a reassignment. The registry calls it marriage.</p>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--play" data-ooc hidden href="#" rel="noopener">
+              <span class="btn__seal" aria-hidden="true">狐</span> Play on OoC
+            </a>
+            <a class="btn btn--ghost" href="#prologue" data-needs="prologue">Read the prologue</a>
+          </div>
+          <aside class="sumi sumi--hero" aria-label="Note from Sumi">
+            <span class="sumi__who">Sumi</span>
+            For the record, it was a very good umbrella.
+          </aside>
+        </div>
+      </div>
+
+      <span class="sprig sprig--hero" data-slot="ornament" data-key="mapleSprig" hidden aria-hidden="true"></span>
+      <svg class="hero__maple hero__maple--a" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#maple"/></svg>
+      <svg class="hero__maple hero__maple--b" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#maple"/></svg>
+    </section>
+
+
+    <!-- ================= CASE NOTES: three attempts ================= -->
+    <section class="attempts" aria-labelledby="attempts-title">
+      <svg class="wave wave--top" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 40 V20 Q25 0 50 20 T100 20 T150 20 T200 20 T250 20 T300 20 T350 20 T400 20 T450 20 T500 20 T550 20 T600 20 T650 20 T700 20 T750 20 T800 20 T850 20 T900 20 T950 20 T1000 20 T1050 20 T1100 20 T1150 20 T1200 20 V40 Z"/></svg>
+      <div class="attempts__inner">
+        <h2 id="attempts-title" class="attempts__title">Case notes <span>· attempts on file</span></h2>
+        <ol class="attempts__list">
+          <li class="attempt reveal">
+            <figure class="attempt__art" data-slot="ornament" data-key="attemptTrain">
+              <svg class="attempt__icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="14" y="8" width="36" height="40" rx="8"/><path d="M14 30 H50 M22 18 H42"/><circle cx="23" cy="39" r="3"/><circle cx="41" cy="39" r="3"/><path d="M20 48 L14 58 M44 48 L50 58"/></svg>
+            </figure>
+            <p class="attempt__no">Attempt 01</p>
+            <h3>A train delay</h3>
+            <p class="attempt__verdict"><span class="seal seal--verdict" aria-hidden="true">否</span> Did not work.</p>
+          </li>
+          <li class="attempt reveal">
+            <figure class="attempt__art" data-slot="ornament" data-key="attemptTicket">
+              <svg class="attempt__icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 20 H58 V28 A4 4 0 0 0 58 36 V44 H6 V36 A4 4 0 0 0 6 28 Z"/><path d="M42 20 V44" stroke-dasharray="3 3"/><path d="M14 30 H34 M14 36 H28"/></svg>
+            </figure>
+            <p class="attempt__no">Attempt 02</p>
+            <h3>A spare ticket</h3>
+            <p class="attempt__verdict"><span class="seal seal--verdict" aria-hidden="true">否</span> Did not work.</p>
+          </li>
+          <li class="attempt reveal">
+            <figure class="attempt__art" data-slot="ornament" data-key="attemptUmbrella">
+              <svg class="attempt__icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M6 32 Q32 2 58 32 Q51 27 45 32 Q38 27 32 32 Q26 27 19 32 Q13 27 6 32 Z"/><path d="M32 32 V52 Q32 58 26 58 Q21 58 21 53"/><path d="M14 10 L12 16 M50 8 L48 14 M40 2 L38 8" class="attempt__rain"/></svg>
+            </figure>
+            <p class="attempt__no">Attempt 03</p>
+            <h3>A conveniently timed umbrella</h3>
+            <p class="attempt__verdict"><span class="seal seal--verdict" aria-hidden="true">否</span> Did not work.</p>
+          </li>
+          <li class="attempt attempt--final reveal">
+            <figure class="attempt__art" data-slot="ornament" data-key="attemptDoor">
+              <svg class="attempt__icon" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="16" y="6" width="32" height="52" rx="2"/><circle cx="41" cy="33" r="2.5"/><path d="M8 58 H56"/></svg>
+            </figure>
+            <p class="attempt__no">Attempt 04</p>
+            <h3>Reassignment</h3>
+            <p class="attempt__verdict"><span class="seal seal--verdict seal--pending" aria-hidden="true">?</span> Pending your answer.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROLOGUE ================= -->
+    <section class="prologue" id="prologue" aria-labelledby="prologue-title" data-needs="prologue">
+      <header class="section-head section-head--center">
+        <p class="eyebrow">Case file · opened three years ago</p>
+        <h2 id="prologue-title">Prologue</h2>
+        <p class="section-head__lede">One wish, three missed connections, and a very frustrated fox. Scroll to read.</p>
+      </header>
+
+      <div class="comic" data-slot="prologue"></div>
+
+      <details class="transcript">
+        <summary>Read the text transcript</summary>
+        <ol class="transcript__list" data-slot="transcript"></ol>
+      </details>
+
+      <div class="knock reveal">
+        <p class="knock__sfx" aria-hidden="true">knock knock</p>
+        <p class="knock__line">Someone’s at the door. What happens next is up to you.</p>
+        <a class="btn btn--play" data-ooc hidden href="#" rel="noopener">
+          <span class="btn__seal" aria-hidden="true">狐</span> Answer it on OoC
+        </a>
+        <p class="knock__fallback" data-ooc-fallback>The story link is on its way.</p>
+      </div>
+    </section>
+
+    <!-- ================= NEIGHBORHOOD ================= -->
+    <section class="neighborhood" id="neighborhood" aria-labelledby="hood-title">
+      <header class="section-head">
+        <p class="eyebrow">A visitor’s guide, lightly annotated</p>
+        <h2 id="hood-title">The neighborhood</h2>
+      </header>
+      <figure class="banner" data-slot="ornament" data-key="streetBanner" hidden></figure>
+
+      <!-- Feature: Kohaku -->
+      <article class="feature reveal" aria-labelledby="c-kohaku">
+        <figure class="feature__art" data-slot="cast" data-key="kohaku" hidden>
+          <span class="corner corner--tl" aria-hidden="true"></span>
+          <span class="corner corner--br" aria-hidden="true"></span>
+        </figure>
+        <div class="feature__body">
+          <p class="file-no">Case file No. 01 · Shrine</p>
+          <h3 id="c-kohaku" class="feature__name">Kohaku</h3>
+          <p class="tag">Fox matchmaker</p>
+          <p class="feature__blurb">Very good at putting two people under one umbrella. Awful at being one of them.</p>
+          <p>Kohaku has been answering wishes at the shrine for longer than anyone can remember. She can arrange a chance meeting down to the minute. Put her across from someone she actually likes, though, and she’ll straighten the paperwork twice rather than ask them to stay for tea. She’s proud of getting the details right; her ears are the first to admit when she hasn’t.</p>
+          <button class="stamp-btn stamp-btn--feature" type="button" aria-label="Stamp Kohaku's case file"><span class="seal seal--stamp" aria-hidden="true">縁</span></button>
+        </div>
+      </article>
+
+      <ol class="entries">
+        <li class="entry reveal" data-initial="K">
+          <figure class="entry__art" data-slot="cast" data-key="kana" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 02 · Shrine</p>
+            <h3 class="entry__name">Kana Sugiura</h3>
+            <p class="tag">Shrine caretaker</p>
+            <p>Kana keeps the shrine open, the steps swept, and the roof from leaking onto the offerings. Her work trousers and red hoodie are as close to a uniform as she cares to get. She knows which rituals matter and which can wait until she’s fixed the ladder.</p>
+            <p>She’s one of the few people who’ll tell Kohaku a miracle was inconvenient. She’ll still help clean up afterward. She may even lend you her good tools, once.</p>
+          </div>
+        </li>
+
+        <li class="entry reveal" data-initial="M">
+          <figure class="entry__art" data-slot="cast" data-key="maki" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 03 · Around the streets</p>
+            <h3 class="entry__name">Maki Shibata</h3>
+            <p class="tag">Tanuki · Street photographer</p>
+            <p>Maki is a tanuki street photographer in tinted glasses who’ll crouch in the middle of a crosswalk for a good reflection. She likes the shot just after everyone drops their pose. Those are the photos people always ask to see and rarely expect to like.</p>
+            <p>She teases shamelessly, but she’ll ask before keeping a personal photo. If she puts the camera down without being asked, she’s probably noticed something worth paying attention to.</p>
+          </div>
+        </li>
+
+        <li class="entry reveal" data-initial="S">
+          <figure class="entry__art" data-slot="cast" data-key="sumi" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 04 · Kohaku’s sleeve</p>
+            <h3 class="entry__name">Sumi</h3>
+            <button class="sumi-peek" type="button" aria-label="Poke Sumi">
+              <span class="sumi-peek__art" data-slot="ornament" data-key="sumiSprite">
+                <svg viewBox="0 0 80 80" aria-hidden="true" focusable="false"><path class="sumi-peek__body" d="M14 70 L20 14 L40 34 L60 14 L66 70 L40 60 Z"/><path class="sumi-peek__fold" d="M40 34 L40 60 M20 14 L40 60 M60 14 L40 60"/><circle cx="31" cy="44" r="2.6"/><circle cx="49" cy="44" r="2.6"/></svg>
+              </span>
+              <span class="sumi-peek__bubble" role="status" aria-live="polite"></span>
+            </button>
+            <p class="tag">Paper fox familiar</p>
+            <p>Sumi is an origami fox with a spool of red thread and a memory for the exact wording of things. The whole familiar can fit in Kohaku’s sleeve, which is convenient right up until the sleeve starts correcting her in public.</p>
+            <p>Sumi has heard Kohaku rehearse most of her speeches and knows where she plans to pause. Unfortunately, that makes it very easy to supply the next line before she gets there.</p>
+          </div>
+        </li>
+
+        <li class="entry reveal" data-initial="K">
+          <figure class="entry__art" data-slot="cast" data-key="kiyotsugu" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 05 · Registry</p>
+            <h3 class="entry__name">Kiyotsugu</h3>
+            <p class="tag">Spirit registrar</p>
+            <p>Kiyotsugu keeps the spirit registry, where even a centuries-old oath has to go in the right drawer. He’ll take a tiny paper fox’s countersignature as seriously as a shrine god’s seal, then hand both of them a correction slip if the date is wrong.</p>
+            <p>His composure can make him seem forbidding, but he’s patient with people who don’t know the rules. He’d much rather explain a form twice than have anyone sign the wrong one.</p>
+            <aside class="sumi" aria-label="Note from Sumi">
+              <span class="sumi__who">Sumi</span>
+              Read the small print. I did.
+            </aside>
+          </div>
+        </li>
+
+        <li class="entry reveal" data-initial="R">
+          <figure class="entry__art" data-slot="cast" data-key="ren" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 06 · Flower shop</p>
+            <h3 class="entry__name">Ren Hanamori <span class="pronouns">(they/them)</span></h3>
+            <p class="tag">Camellia spirit · Florist</p>
+            <p>Ren is a camellia spirit who runs a flower shop and would prefer the flowers to be the interesting part of that sentence. They’ll tell you which stems will last a week, which ones want a clean vase, and which ones only looked good in the window.</p>
+            <p>When somebody insists a fallen petal is an omen, Ren usually reaches for the broom. If you want a bouquet to say something, they’d rather you write it on the card.</p>
+          </div>
+        </li>
+
+        <li class="entry reveal" data-initial="S">
+          <figure class="entry__art" data-slot="cast" data-key="shigeru" hidden></figure>
+          <div class="entry__body">
+            <p class="file-no">No. 07 · Shrine regular</p>
+            <h3 class="entry__name">Shigeru Okabe <span class="pronouns">&amp; Mugi</span></h3>
+            <p class="tag">Shrine regular · Rescue dog</p>
+            <p>Shigeru is a shrine regular in his fifties whose idea of a good afternoon is a walk with no particular destination. He brings a crossbody bag full of things Mugi might need and lets the dog decide when they’ve gone far enough. They rarely agree on what counts as far enough.</p>
+            <p>He likes catching up with Kohaku, but he’s never given her a love life to fix. He already has company, places to be, and a dog who’ll pull him halfway down the street when he says goodbye.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= COVERS (optional) ================= -->
+    <section class="covers" id="covers" aria-labelledby="covers-title" data-needs="covers">
+      <header class="section-head">
+        <p class="eyebrow">Same title, different scene</p>
+        <h2 id="covers-title">Alternate covers</h2>
+        <p class="section-head__lede">Select a cover to view it larger.</p>
+      </header>
+      <ul class="covers__list" data-slot="covers"></ul>
+      <aside class="sumi sumi--covers" aria-label="Note from Sumi">
+        <span class="sumi__who">Sumi</span>
+        Same title. Different trouble.
+      </aside>
+    </section>
+
+    <!-- ================= AFTER THE LANTERNS COME ON ================= -->
+    <section class="playing" id="playing" aria-labelledby="playing-title">
+      <svg class="wave wave--dusk" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0 V20 Q25 40 50 20 T100 20 T150 20 T200 20 T250 20 T300 20 T350 20 T400 20 T450 20 T500 20 T550 20 T600 20 T650 20 T700 20 T750 20 T800 20 T850 20 T900 20 T950 20 T1000 20 T1050 20 T1100 20 T1150 20 T1200 20 V0 Z"/></svg>
+      <figure class="playing__scene" data-slot="ornament" data-key="duskScene" hidden></figure>
+      <div class="foxfire" aria-hidden="true"></div>
+      <div class="playing__window" aria-hidden="true">
+        <span class="playing__glow"></span>
+        <span class="playing__lantern playing__lantern--a"></span>
+        <span class="playing__lantern playing__lantern--b"></span>
+      </div>
+      <div class="playing__inner">
+        <header class="section-head">
+          <p class="eyebrow eyebrow--light">A walk around the block</p>
+          <h2 id="playing-title">After the lanterns come on</h2>
+        </header>
+        <ul class="facts">
+          <li class="fact reveal">
+            <span class="fact__mark" aria-hidden="true">一</span>
+            <div><h3>Up the shrine steps</h3>
+            <p>At dusk, the stone lanterns light one by one. If you hear a hammer after the last visitor has gone, that’s Kana. Leave a wish at the offering box if you like. Kohaku will still be at her desk long after the steps are empty.</p></div>
+          </li>
+          <li class="fact reveal">
+            <span class="fact__mark" aria-hidden="true">二</span>
+            <div><h3>Past the flower shop</h3>
+            <p>Ren brings the pavement buckets inside before it gets cold. After rain, the shop lights stretch across the puddles, which explains why Maki is squatting by the gutter and asking everyone not to move.</p></div>
+          </li>
+          <li class="fact reveal">
+            <span class="fact__mark" aria-hidden="true">三</span>
+            <div><h3>Home along the river</h3>
+            <p>Follow the low wall back toward the apartment lights. You’ll probably pass Shigeru and Mugi on their last lap, although Mugi can turn one lap into three if the same lamppost still smells interesting.</p></div>
+          </li>
+        </ul>
+        <aside class="sumi sumi--light" aria-label="Note from Sumi">
+          <span class="sumi__who">Sumi</span>
+          Mugi’s route is not to scale. I checked.
+        </aside>
+        <div class="playing__cta">
+          <a class="btn btn--play btn--onDark" data-ooc hidden href="#" rel="noopener">
+            <span class="btn__seal" aria-hidden="true">狐</span> Play on OoC
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__title"><span class="seal seal--tiny" aria-hidden="true">縁</span> I Accidentally Married a Kitsune</p>
+    <p>A companion to the story on OoC by Spectre FM. The story itself lives on OoC.</p>
+    <p class="site-footer__small">No accounts, no cookies, no tracking.</p>
+    <button class="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Alternate cover">
+    <form method="dialog" class="lightbox__frame">
+      <img class="lightbox__img" alt="">
+      <p class="lightbox__caption"></p>
+      <div class="lightbox__controls">
+        <button type="button" class="lightbox__prev" aria-label="Previous cover">‹</button>
+        <button type="submit" class="lightbox__close">Close</button>
+        <button type="button" class="lightbox__next" aria-label="Next cover">›</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Shared maple leaf symbol -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="maple" viewBox="0 0 100 100">
+      <path d="M50 4 L57 26 L72 16 L68 36 L90 32 L76 48 L94 58 L70 62 L76 80 L56 70 L52 96 L48 96 L44 70 L24 80 L30 62 L6 58 L24 48 L10 32 L32 36 L28 16 L43 26 Z"/>
+    </symbol>
+  </svg>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
